@@ -1,7 +1,7 @@
 apiVersion: operators.coreos.com/v1alpha1
 kind: ClusterServiceVersion
 metadata:
-  name: runoncedurationoverrideoperator.v1.2.4
+  name: runoncedurationoverrideoperator.v1.2.5
   namespace: run-once-duration-override-operator
   labels:
     operatorframework.io/arch.amd64: supported
@@ -39,7 +39,7 @@ metadata:
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
     features.operators.openshift.io/csi: "false"
-    olm.skipRange: ">=1.1.0 <1.2.4"
+    olm.skipRange: ">=1.1.0 <1.2.5"
     description: An operator to manage the OpenShift RunOnceDurationOverride Mutating Admission Webhook Server
     repository: https://github.com/openshift/run-once-duration-override-operator
     support: Red Hat, Inc.
@@ -73,6 +73,7 @@ spec:
     - runoncedurationoverrideoperator.v1.2.1
     - runoncedurationoverrideoperator.v1.2.2
     - runoncedurationoverrideoperator.v1.2.3
+    - runoncedurationoverrideoperator.v1.2.4
   customresourcedefinitions:
     owned:
       - displayName: Run Once Duration Override
@@ -87,7 +88,7 @@ spec:
   provider:
     name: Red Hat, Inc.
   maturity: beta
-  version: 1.2.4
+  version: 1.2.5
   relatedImages:
     - name: run-once-duration-override-operand
       image: registry-proxy.engineering.redhat.com/rh-osbs/run-once-duration-override-rhel-9:latest
@@ -104,7 +105,7 @@ spec:
   minKubeVersion: 1.30.0
   labels:
     olm-owner-enterprise-app: run-once-duration-override-operator
-    olm-status-descriptors: run-once-duration-override-operator.v1.2.4
+    olm-status-descriptors: run-once-duration-override-operator.v1.2.5
   installModes:
     - supported: true
       type: OwnNamespace
@@ -342,7 +343,7 @@ spec:
                       - name: RELATED_IMAGE_OPERAND_IMAGE
                         value: registry-proxy.engineering.redhat.com/rh-osbs/run-once-duration-override-rhel-9:latest
                       - name: OPERAND_VERSION
-                        value: 1.2.4
+                        value: 1.2.5
                     ports:
                       - containerPort: 8080
                     readinessProbe:
