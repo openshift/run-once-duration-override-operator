@@ -16,11 +16,13 @@ entries:
     replaces: runoncedurationoverrideoperator.v1.0.0
     skipRange: '>=0.0.0 <1.0.3'
   - name: runoncedurationoverrideoperator.v1.0.4
+  - name: runoncedurationoverrideoperator.v1.0.5
     skips:
     - runoncedurationoverrideoperator.v1.0.0
     - runoncedurationoverrideoperator.v1.0.1
     - runoncedurationoverrideoperator.v1.0.2
     - runoncedurationoverrideoperator.v1.0.3
+    - runoncedurationoverrideoperator.v1.0.4
   name: stable
   package: run-once-duration-override-operator
   schema: olm.channel
@@ -38,5 +40,8 @@ entries:
   schema: olm.bundle
 # runoncedurationoverrideoperator.v1.0.4
 - image: registry.redhat.io/run-once-duration-override-operator/run-once-duration-override-operator-bundle@sha256:fe2bf31b8fad3b7a91416f346f3d22df9c579fbb73624a2eec54284d6e8698c0
+  schema: olm.bundle
+# runoncedurationoverrideoperator.v1.0.5
+- image: registry.redhat.io/run-once-duration-override-operator/run-once-duration-override-operator-bundle@sha256:3fb2c714252e032cf2d55a31d1cabae64f892a7b4bc39535072f9af9ba57d641
   schema: olm.bundle
 schema: olm.template.basic

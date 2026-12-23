@@ -13,6 +13,7 @@ entries:
     skipRange: '>=0.0.0 <1.0.2'
   - name: runoncedurationoverrideoperator.v1.0.3
   - name: runoncedurationoverrideoperator.v1.0.4
+  - name: runoncedurationoverrideoperator.v1.0.5
   - name: runoncedurationoverrideoperator.v1.1.0
     replaces: runoncedurationoverrideoperator.v1.0.0
     skipRange: '>=1.0.0 <1.1.0'
@@ -28,6 +29,9 @@ entries:
   - name: runoncedurationoverrideoperator.v1.1.4
     replaces: runoncedurationoverrideoperator.v1.0.0
     skipRange: '>=1.0.0 <1.1.4'
+  - name: runoncedurationoverrideoperator.v1.1.5
+    replaces: runoncedurationoverrideoperator.v1.0.0
+    skipRange: '>=1.0.0 <1.1.5'
   - name: runoncedurationoverrideoperator.v1.2.0
     replaces: runoncedurationoverrideoperator.v1.1.0
     skipRange: '>=1.1.0 <1.2.0'
@@ -43,6 +47,9 @@ entries:
   - name: runoncedurationoverrideoperator.v1.2.4
     replaces: runoncedurationoverrideoperator.v1.1.0
     skipRange: '>=1.1.0 <1.2.4'
+  - name: runoncedurationoverrideoperator.v1.2.5
+    replaces: runoncedurationoverrideoperator.v1.1.0
+    skipRange: '>=1.1.0 <1.2.5'
     skips:
     - runoncedurationoverrideoperator.v1.0.0
     - runoncedurationoverrideoperator.v1.0.1
@@ -62,6 +69,7 @@ entries:
     - runoncedurationoverrideoperator.v1.2.1
     - runoncedurationoverrideoperator.v1.2.2
     - runoncedurationoverrideoperator.v1.2.3
+    - runoncedurationoverrideoperator.v1.2.4
   name: stable
   package: run-once-duration-override-operator
   schema: olm.channel
@@ -80,6 +88,9 @@ entries:
 # runoncedurationoverrideoperator.v1.0.4
 - image: registry.redhat.io/run-once-duration-override-operator/run-once-duration-override-operator-bundle@sha256:fe2bf31b8fad3b7a91416f346f3d22df9c579fbb73624a2eec54284d6e8698c0
   schema: olm.bundle
+# runoncedurationoverrideoperator.v1.0.5
+- image: registry.redhat.io/run-once-duration-override-operator/run-once-duration-override-operator-bundle@sha256:3fb2c714252e032cf2d55a31d1cabae64f892a7b4bc39535072f9af9ba57d641
+  schema: olm.bundle
 # runoncedurationoverrideoperator.v1.1.0
 - image: registry.redhat.io/run-once-duration-override-operator/run-once-duration-override-operator-bundle@sha256:0cf817432277977ae75e28b95be321ff92600fb57f89b54533272657430d16f2
   schema: olm.bundle
@@ -95,6 +106,9 @@ entries:
 # runoncedurationoverrideoperator.v1.1.4
 - image: registry.redhat.io/run-once-duration-override-operator/run-once-duration-override-operator-bundle@sha256:5217d3e770e0ba387d8b857d43b29499da5d21d7166cd1103ed968e828326855
   schema: olm.bundle
+# runoncedurationoverrideoperator.v1.1.5
+- image: registry.redhat.io/run-once-duration-override-operator/run-once-duration-override-operator-bundle@sha256:dba2d1cb56196afd44b9c67c0d4e1236618c0e4d1b1a40e7519dc5f4e19ba493
+  schema: olm.bundle
 # runoncedurationoverrideoperator.v1.2.0
 - image: registry.redhat.io/run-once-duration-override-operator/run-once-duration-override-operator-bundle@sha256:68178c1bdb8ea36faf602d639af290096b40d796aaf8f0e66bff1f6de1ec036a
   schema: olm.bundle
@@ -109,5 +123,8 @@ entries:
   schema: olm.bundle
 # runoncedurationoverrideoperator.v1.2.4
 - image: registry.redhat.io/run-once-duration-override-operator/run-once-duration-override-operator-bundle@sha256:4f639023f0db783dab98512398d6f263f39d75ecd95d9113c0c1f80b51d29ee7
+  schema: olm.bundle
+# runoncedurationoverrideoperator.v1.2.5
+- image: registry.redhat.io/run-once-duration-override-operator/run-once-duration-override-operator-bundle@sha256:75360a9e47f425cdc0783bdd2f8321263b746a7a4cbccba0f3a0b27a3a298358
   schema: olm.bundle
 schema: olm.template.basic
