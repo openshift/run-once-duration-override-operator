@@ -1,6 +1,6 @@
 # The base image is expected to contain
 # /bin/opm (with a serve subcommand) and /bin/grpc_health_probe
-# Bump to v4.18 tag once available
+# Bump to v4.18 tag once available 
 FROM registry.redhat.io/openshift4/ose-operator-registry-rhel9:v4.20
 
 # Configure the entrypoint and command
