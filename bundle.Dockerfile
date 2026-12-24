@@ -5,7 +5,7 @@ COPY . .
 RUN mkdir licenses
 COPY ./LICENSE licenses/.
 
-ARG OPERATOR_IMAGE=registry.redhat.io/run-once-duration-override-operator/run-once-duration-override-rhel9-operator@sha256:969c2015b9008d71b5de52c5f79842d9bf98c91e80b5f48ed4dffaa04d38684e
+ARG OPERATOR_IMAGE=registry.redhat.io/run-once-duration-override-operator/run-once-duration-override-rhel9-operator@sha256:20d16371675b8f79b7faf8f5a065d262fc67c0d3d135c12c837bc6efe5f8ab32
 # artificial distance to avoid rebase conflicts when the operand and the operator image gets updated at the same time
 #
 #
